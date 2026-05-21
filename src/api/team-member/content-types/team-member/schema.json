@@ -1,0 +1,59 @@
+{
+  "kind": "collectionType",
+  "collectionName": "team_members",
+  "info": {
+    "singularName": "team-member",
+    "pluralName": "team-members",
+    "displayName": "Team Member",
+    "description": "HNBIB team members displayed on the About Us page"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "role": {
+      "type": "string",
+      "required": true
+    },
+    "department": {
+      "type": "enumeration",
+      "enum": [
+        "Executive",
+        "Corporate Finance",
+        "Stockbrokers",
+        "Securities",
+        "Research",
+        "Operations"
+      ],
+      "required": true,
+      "default": "Executive"
+    },
+    "photo": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": ["images"]
+    },
+    "bio": {
+      "type": "text"
+    },
+    "linkedIn": {
+      "type": "string"
+    },
+    "displayOrder": {
+      "type": "integer",
+      "required": true,
+      "default": 99
+    },
+    "isActive": {
+      "type": "boolean",
+      "required": true,
+      "default": true
+    }
+  }
+}

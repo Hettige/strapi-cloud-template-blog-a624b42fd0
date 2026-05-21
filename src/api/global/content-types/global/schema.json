@@ -4,8 +4,8 @@
   "info": {
     "singularName": "global",
     "pluralName": "globals",
-    "displayName": "Global",
-    "description": "Define global settings"
+    "displayName": "Site Settings",
+    "description": "Global site settings — address, contact, regulatory info, social links"
   },
   "options": {
     "draftAndPublish": false
@@ -14,22 +14,54 @@
   "attributes": {
     "siteName": {
       "type": "string",
+      "required": true,
+      "default": "HNB Investment Bank Limited"
+    },
+    "tagline": {
+      "type": "string",
+      "maxLength": 160
+    },
+    "address": {
+      "type": "text",
       "required": true
+    },
+    "phone": {
+      "type": "string"
+    },
+    "email": {
+      "type": "email"
+    },
+    "regulatedBy": {
+      "type": "string",
+      "required": true,
+      "default": "Securities & Exchange Commission of Sri Lanka"
+    },
+    "cseStatus": {
+      "type": "string",
+      "default": "CSE Full Member"
+    },
+    "cbslStatus": {
+      "type": "string",
+      "default": "CBSL Primary Dealer"
+    },
+    "established": {
+      "type": "integer",
+      "default": 1992
+    },
+    "linkedIn": {
+      "type": "string"
+    },
+    "facebook": {
+      "type": "string"
+    },
+    "footerCopyright": {
+      "type": "string"
     },
     "favicon": {
       "type": "media",
       "multiple": false,
       "required": false,
-      "allowedTypes": ["images", "files", "videos"]
-    },
-    "siteDescription": {
-      "type": "text",
-      "required": true
-    },
-    "defaultSeo": {
-      "type": "component",
-      "repeatable": false,
-      "component": "shared.seo"
+      "allowedTypes": ["images"]
     }
   }
 }

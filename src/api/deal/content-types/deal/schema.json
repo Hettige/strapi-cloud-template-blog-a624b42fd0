@@ -1,0 +1,67 @@
+{
+  "kind": "collectionType",
+  "collectionName": "deals",
+  "info": {
+    "singularName": "deal",
+    "pluralName": "deals",
+    "displayName": "Deal",
+    "description": "Corporate Finance landmark transactions shown on the track record section"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "client": {
+      "type": "string",
+      "required": true
+    },
+    "dealType": {
+      "type": "enumeration",
+      "enum": [
+        "IPO",
+        "Rights Issue",
+        "Debenture",
+        "Bond",
+        "High-Yield Bond",
+        "Private Placement",
+        "Corporate Advisory",
+        "PE/VC"
+      ],
+      "required": true
+    },
+    "amountLabel": {
+      "type": "string",
+      "required": true
+    },
+    "amountValue": {
+      "type": "decimal"
+    },
+    "year": {
+      "type": "integer",
+      "required": true
+    },
+    "description": {
+      "type": "text"
+    },
+    "role": {
+      "type": "string"
+    },
+    "clientLogo": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": ["images"]
+    },
+    "isFeatured": {
+      "type": "boolean",
+      "required": true,
+      "default": false
+    },
+    "displayOrder": {
+      "type": "integer",
+      "required": true,
+      "default": 99
+    }
+  }
+}

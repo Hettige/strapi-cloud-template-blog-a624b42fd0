@@ -1,0 +1,46 @@
+{
+  "kind": "collectionType",
+  "collectionName": "rates",
+  "info": {
+    "singularName": "rate",
+    "pluralName": "rates",
+    "displayName": "Rate",
+    "description": "Live interest rates — Repo, T-Bill, T-Bond — shown on securities pages and ticker"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "instrument": {
+      "type": "enumeration",
+      "enum": [
+        "Repo",
+        "T-Bill",
+        "T-Bond"
+      ],
+      "required": true
+    },
+    "tenor": {
+      "type": "string",
+      "required": true
+    },
+    "rate": {
+      "type": "decimal",
+      "required": true
+    },
+    "effectiveDate": {
+      "type": "date",
+      "required": true
+    },
+    "notes": {
+      "type": "string",
+      "maxLength": 100
+    },
+    "isActive": {
+      "type": "boolean",
+      "required": true,
+      "default": true
+    }
+  }
+}
